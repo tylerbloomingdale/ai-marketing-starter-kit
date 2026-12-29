@@ -11,6 +11,8 @@ Do these in order. Don't start with the helpers.
 
 **1. Make your own copy.** Make a free account at github.com and come back here. Press **Use this template**, then **Create a new repository**. Give it a name, choose **Private**, and create it. Now you've got your own folder with all these files in it, and nobody else can see it.
 
+Don't see that button? Press **Code**, then **Download ZIP**, and unzip it. Make a new private repository, press **Add file**, then **Upload files**, and drag in everything that's inside the unzipped folder. Then press **Commit changes**.
+
 **2. Fill in the plan.** Paste prompt 1 from [PROMPTS.md](PROMPTS.md) into Claude or ChatGPT and let it interview you. Then open PLAN.md in your copy and press the pencil. Select everything that's in there, delete it, paste in what it gave you, and press **Commit changes**. That just means save. If you paste under the old text instead, you'll have two plans.
 
 **3. Fill in the rules.** Same thing with prompt 2 and RULES.md.
